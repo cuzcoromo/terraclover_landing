@@ -1,6 +1,7 @@
 import { Logo } from "@/components/logo";
 import { Separator } from "@/components/ui/separator";
-import { Mail, Phone, Linkedin, Facebook, Instagram } from "lucide-react";
+import { Mail, Phone,  InstagramIcon } from "lucide-react";
+import { Facebook } from 'lucide-react';
 import Link from "next/link";
 
 export function FooterSection() {
@@ -9,7 +10,8 @@ export function FooterSection() {
       <div className="container mx-auto px-4 md:px-6 py-12">
         <div className="grid md:grid-cols-3 gap-8 text-center md:text-left">
           <div className="flex flex-col items-center md:items-start">
-            <Logo className="mb-4 text-accent-foreground" />
+            {/* <Logo className="mb-4 text-accent-foreground " /> */}
+            <Logo className="mb-4 text-white" variant="footer" />
             <p className="text-sm max-w-xs text-accent-foreground/80">
               Construyendo futuro en armonía con la naturaleza.
             </p>
@@ -28,9 +30,8 @@ export function FooterSection() {
           <div>
             <h4 className="font-headline text-lg font-semibold mb-2">Síguenos</h4>
             <div className="flex justify-center md:justify-start gap-4">
-              <Link href="#" className="hover:opacity-80 transition-opacity"><Linkedin className="h-6 w-6" /></Link>
               <Link href="#" className="hover:opacity-80 transition-opacity"><Facebook className="h-6 w-6" /></Link>
-              <Link href="#" className="hover:opacity-80 transition-opacity"><Instagram className="h-6 w-6" /></Link>
+              <Link href="#" className="hover:opacity-80 transition-opacity"><InstagramIcon className="h-6 w-6" /></Link>
             </div>
           </div>
         </div>

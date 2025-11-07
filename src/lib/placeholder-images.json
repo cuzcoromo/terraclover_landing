@@ -3,8 +3,8 @@
     {
       "id": "hero-background",
       "description": "A lush, vibrant image of the Amazon rainforest, showcasing dense green foliage and a sense of tranquility.",
-      "imageUrl": "https://images.unsplash.com/photo-1622541076378-2c98c5d7ab64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhbWF6b24lMjByYWluZm9yZXN0fGVufDB8fHx8MTc2MjM0ODMzNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "amazon rainforest"
+      "imageUrl": "/image_section_01.jpg",
+      "imageHint": "tropical landscape"
     },
     {
       "id": "monte-luna-project",
